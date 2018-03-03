@@ -1,4 +1,4 @@
-Welcome to the APLTree wiki!
+## Overview
 
 The APLTree library is an Open Source project; all members run under the &mdash; quite relaxed &mdash; MIT license.
 
@@ -9,6 +9,11 @@ Key points:
 
 For a full list with features and platform availability see [[Members]].
 
+
+## Supported platforms
+
+Potentially Windows, Linux and Mac OS are supported. There are no plans to support AIX and the PI.
+
 ----
-Note that prior to 2018-02 several applications supporting the Dyalog APL programmmer during the development cycle were also part of the APLTree library. Those application have been removed from the APLTree library; they are now available as members of the [apl-cation](https://github.com/aplteam/apl-cation) project.
+Note that prior to 2018-02 several applications supporting the Dyalog APL programmmer during the development cycle were also part of the APLTree library. Those application have been removed from the APLTree library; they are now available as members of the [APL-cation](https://github.com/aplteam/apl-cation) project.
 
