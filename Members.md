@@ -3,21 +3,23 @@
 |[APLTreeUtils]    | Yes | Yes | Yes | General utilities; `:Include`d in most of the following scripts            |
 |[DateAndTime]     | Yes | Yes | Yes | Cast date and time, do math with date, calculate Easter, week number and more |
 |[EventCodes]      | Yes | Yes | Yes | Provides symbolic names for all trappable events|
-|[Execute]         | Yes | No  | No  | Start a new process or application|
+|[Execute]         | Yes | n/a | n/a | Start a new process or application|
 |[FilesAndDirs]    | Yes | Yes | Yes | Deal with files and directories|
 |[HandleError]     | Yes | Yes | Yes | Error trapping on a general level |
 |[IniFiles]        | Yes | Yes | Yes | Dealing with INI files |
 |[Logger]          | Yes | Yes | Yes | Writing Log Files |
-|[Markdown2Help]   | Yes | No  | No  | CHM-like functionality implemented in Dyalog|
 |[MarkAPL]         | Yes | Yes | Yes | Converts Markdown to HTML5|
 |[OS]              | Yes | Yes | Yes | Anything related to your operating system|
-|[ServiceState]    | Yes | No  | No  | Interface between Windows Services and APL applications |
+|[ServiceState]    | Yes | n/a | n/a | Interface between Windows Services and APL applications |
 |[SevenZip]        | Yes | Yes | No  | Interface to the Open Source zipper 7zip |
-|[ShowChmHelp]     | Yes | No  | No  | Display help files and topics within help files |
-|[WindowsEventLog] | Yes | No  | No  | Dealing with the Windows Event Log |
-|[WinReg]          | Yes | No  | No  | Dealing with the Windows Registry |
-|[WinRegSimple]    | Yes | No  | No  | Dealing with the Windows Registry |
-|[WinSys]          | Yes | No  | No  | Get information closely related to Windows |
+|[ShowChmHelp]     | Yes | n/a | n/a | Display help files and topics within help files |
+|[WindowsEventLog] | Yes | n/a | n/a | Dealing with the Windows Event Log |
+|[WinReg]          | Yes | n/a | n/a | Dealing with the Windows Registry |
+|[WinRegSimple]    | Yes | n/a | n/a | Dealing with the Windows Registry |
+|[WinSys]          | Yes | n/a | n/a | Get information closely related to Windows |
+
+* "No" means that the application could run under that OS but has not been extended to do so yet.
+* "n/a" means that there is no point to make that application available under the OS, usually for technical reasons.
 
 
 [APLTreeUtils]: https://github.com/aplteam/APLTreeUtils
