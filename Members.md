@@ -1,4 +1,5 @@
 |Name          | Windows | Linux | Mac | Description |
+|--------------|---------|-------|-----|-------------|
 | APLTreeUtils | Yes     | Yes   | Yes | General utilities; `:Include`d in most of the following scripts |
 | DateAndTime  | Yes     | Yes   | Yes | Cast date and time, do math with date, calculate Easter, week no. and more |
 ||[[EventCodes]]      || (./)        || (./)       || (./)   || [[https://github.com/aplteam/EventCodes | GitHub]]  || Provides symbolic names for all trappable events||
