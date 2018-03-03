@@ -1,7 +1,7 @@
 |Name              | Win | Lin | Mac | Description                                                                |
 |------------------|-----|-----|-----|----------------------------------------------------------------------------|
 |[APLTreeUtils]    | Yes | Yes | Yes | General utilities; `:Include`d in most of the following scripts            |
-|[DateAndTime]     | Yes | Yes | Yes | Cast date and time, do math with date, calculate Easter, week no. and more |
+|[DateAndTime]     | Yes | Yes | Yes | Cast date and time, do math with date, calculate Easter, week number and more |
 |[EventCodes]      | Yes | Yes | Yes | Provides symbolic names for all trappable events|
 |[Execute]         | Yes | No  | No  | Start a new process or application|
 |[FilesAndDirs]    | Yes | Yes | Yes | Deal with files and directories|
