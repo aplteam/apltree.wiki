@@ -2,6 +2,7 @@
 |------------------|-----|-----|-----|----------------------------------------------------------------------------|
 |[APLTreeUtils]    | Yes | Yes | Yes | General utilities; `:Include`d in most of the following scripts            |
 |[CompareSimple]   | Yes | no  | no  | Compare two APL objects, either in WS or on disk (if SALT or acre managed) |
+|[Compare]         | Yes | no  | no  | Compare and possible merge two namespaces                                  |
 |[DateAndTime]     | Yes | Yes | Yes | Cast date and time, do maths with date, calculate Easter, week number and more |
 |[EventCodes]      | Yes | Yes | Yes | Provides symbolic names for all trappable events|
 |[Execute]         | Yes | n/a | n/a | Start a new process or application|
