@@ -24,6 +24,8 @@
 
 
 [APLTreeUtils]: https://github.com/aplteam/APLTreeUtils
+[CompareSimple]: https://github.com/aplteam/CompareSimple
+Compare]: https://github.com/aplteam/Compare
 [DateAndTime]: https://github.com/aplteam/DateAndTime
 [EventCodes]: https://github.com/aplteam/EventCodes
 [Execute]: https://github.com/aplteam/Execute
