@@ -1,5 +1,5 @@
 |Name              | Win | Lin | Mac | Description                                                                |
-|------------------|-----|-----|-----|----------------------------------------------------------------------------|
+|:-----------------|:----|:----|:----|:---------------------------------------------------------------------------|
 |[APLTreeUtils]    | Yes | Yes | Yes | General utilities; `:Include`d in most of the following scripts            |
 |[CompareSimple]   | Yes | no  | no  | Compare two APL objects, either in WS or on disk (if SALT or acre managed) |
 |[Compare]         | Yes | no  | no  | Compare and possible merge two namespaces                                  |
@@ -15,6 +15,7 @@
 |[ServiceState]    | Yes | n/a | n/a | Interface between Windows Services and APL applications |
 |[SevenZip]        | Yes | Yes | No  | Interface to the Open Source zipper 7zip |
 |[ShowChmHelp]     | Yes | n/a | n/a | Display help files and topics within help files |
+|[Tester]          | Yes | Yes | Yes | Test framework for Unit tests |
 |[WindowsEventLog] | Yes | n/a | n/a | Dealing with the Windows Event Log |
 |[WinReg]          | Yes | n/a | n/a | Dealing with the Windows Registry |
 |[WinRegSimple]    | Yes | n/a | n/a | Dealing with the Windows Registry |
