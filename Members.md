@@ -21,8 +21,8 @@
 |[WinRegSimple]    | Yes | n/a | n/a | Dealing with the Windows Registry |
 |[WinSys]          | Yes | n/a | n/a | Get information closely related to Windows |
 
-* "No" means that the application could run under that OS but has not been extended to do so yet.
-* "n/a" means that there is no point to make that application available under the OS, usually for technical reasons.
+* "No" : the application could run under that OS but has not been extended yet.
+* "n/a" : there is no point in making the application available under that OS, usually for technical reasons.
 
 
 [APLTreeUtils]: https://github.com/aplteam/APLTreeUtils
