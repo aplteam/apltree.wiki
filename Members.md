@@ -7,7 +7,7 @@
 |[EventCodes]      | Yes | Yes | Yes | Provides symbolic names for all trappable events                           |
 |[Execute]         | Yes | n/a | n/a | Start a new process or application                                         |
 |[FilesAndDirs]    | Yes | Yes | Yes | Deal with files and directories                                            |
-|[GitHubAPIv3]     | Yes | No  | No  | Interface to GitHub's REST API (version 3)                                 |
+|[GitHubAPIv3](https://github.com/aplteam/GitHubAPIv3)     | Yes | No  | No  | Interface to GitHub's REST API (version 3)                                 |
 |[HandleError]     | Yes | Yes | Yes | Error trapping on a general level                                          |
 |[IniFiles]        | Yes | Yes | Yes | Dealing with INI files                                                     |
 |[Logger]          | Yes | Yes | Yes | Writing Log Files                                                          |
