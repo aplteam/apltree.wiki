@@ -16,7 +16,7 @@ Potentially Windows, Linux and Mac OS are supported. There are no plans to suppo
 
 ## Downloads
 
-You can of course download or clone any project from it's own project page on GitHub, but you can also use https://download.aplwiki.com/ for this. The page is also accessible via FTP.
+You can download or clone any project from it's own project page on GitHub. The page https://download.aplwiki.com/ is now retired.
 
 ----
 Note that prior to 2018-02 several applications supporting the Dyalog APL programmmer during the development cycle were also part of the APLTree library. Those application have been removed from the APLTree library; they are now available as members of the [APL-cation](https://github.com/aplteam/apl-cation) project.
