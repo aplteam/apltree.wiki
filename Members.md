@@ -3,7 +3,7 @@
 |[APLTreeUtils]    | Yes | Yes | Yes | General utilities; `:Include`d in most of the following scripts            |
 |[CompareSimple]   | Yes | No  | No  | Compare two APL objects, either in WS or on disk (if SALT or acre managed) |
 |[DateAndTime]     | Yes | Yes | Yes | Cast date and time, do maths with date, calculate Easter, week number and more |
-|[DotNetZip]       | Yes | Yes | Yes | Zip and unzip files/folders under Windows, Linux and Mac OS                |
+|[DotNetZip](aplteam/DotNetZip)       | Yes | Yes | Yes | Zip and unzip files/folders under Windows, Linux and Mac OS                |
 |[EventCodes]      | Yes | Yes | Yes | Provides symbolic names for all trappable events                           |
 |[Execute]         | Yes | n/a | n/a | Start a new process or application                                         |
 |[FilesAndDirs]    | Yes | Yes | Yes | Deal with files and directories                                            |
