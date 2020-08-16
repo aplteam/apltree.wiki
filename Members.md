@@ -1,5 +1,6 @@
 |Name              | Win | Lin | Mac | Description                                                                      |
 |:-----------------|:----|:----|:----|:---------------------------------------------------------------------------------|
+|[APLProcess]      | Yes | Yes | Yes | Start an APL process from within APL in a controlled manner                      |
 |[APLTreeUtils]    | Yes | Yes | Yes | General utilities; `:Include`d in most of the following scripts                  |
 |[CodeCoverage]    | Yes | Yes | Yes | Collect data that allow reporting on code coverage, typically for test cases     |
 |[CompareSimple]   | Yes | No  | No  | Compare two APL objects, either in WS or on disk (if SALT or acre managed)       |
