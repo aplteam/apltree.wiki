@@ -4,6 +4,7 @@
 |[APLTreeUtils]    | Yes | Yes | Yes | General utilities; `:Include`d in most of the following scripts                  |
 |[CodeCoverage]    | Yes | Yes | Yes | Collect data that allow reporting on code coverage, typically for test cases     |
 |[CompareSimple]   | Yes | No  | No  | Compare two APL objects, either in WS or on disk (if SALT or acre managed)       |
+|[Compare](https://github.com/aplteam/Compare)         | Yes | &mdash;   | &mdash;  | Adds powerful tools like "Merge" to `CompareSimple`                   |
 |[DateAndTime]     | Yes | Yes | Yes | Cast date and time, do maths with date, calculate Easter, week number and more   |
 |[DotNetZip](https://github.com/aplteam/DotNetZip)       | Yes | Yes | Yes | Zip and unzip files/folders                |
 |[EventCodes]      | Yes | Yes | Yes | Provides symbolic names for all trappable events                                 |
