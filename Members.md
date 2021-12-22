@@ -19,8 +19,8 @@
 |[ServiceState]    | Yes | n/a | n/a | Interface between Windows Services and APL applications                          |
 |[SevenZip]        | Yes | Yes | No  | Interface to the Open Source zipper 7zip                                         |
 |[ShowChmHelp]     | Yes | n/a | n/a | Display help files and topics within help files                                  |
-|[SMTP]            | Yes | Yes | Yes | Send Emails via SMTP                                                             |
-|[Tester2](https://github.com/aplteam/Tester2)          | Yes | Yes | Yes | Test framework for Unit tests               |
+|[SMTP](https://github.com/aplteam/SMTP)       | Yes | Yes | Yes | Send Emails via SMTP                                 |
+|[Tester2](https://github.com/aplteam/Tester2) | Yes | Yes | Yes | Test framework for Unit tests                        |
 |[WindowsEventLog] | Yes | n/a | n/a | Dealing with the Windows Event Log                                               |
 |[WinReg]          | Yes | n/a | n/a | Dealing with the Windows Registry                                                |
 |[WinRegSimple]    | Yes | n/a | n/a | Dealing with the Windows Registry                                                |
