@@ -26,6 +26,7 @@
 |[WinReg]          | Yes | n/a | n/a | Dealing with the Windows Registry                                                |
 |[WinRegSimple]    | Yes | n/a | n/a | Dealing with the Windows Registry                                                |
 |[WinSys]          | Yes | n/a | n/a | Get information closely related to Windows                                       |
+|[ZipArchive]      | Yes | Yes | Yes | Zipping and unzipping with .NET on Windows and zip/unzip on other platforms      |
 
 
 * "No" : the application could run under that OS but has not been extended yet.
@@ -58,4 +59,4 @@
 [WinReg]: https://github.com/aplteam/WinReg
 [WinRegSimple]: https://github.com/aplteam/WinRegSimple
 [WinSys]: https://github.com/aplteam/WinSys
-
+[ZipArchive]: https://github.com/aplteam/ZipArchive
