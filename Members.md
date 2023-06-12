@@ -7,7 +7,7 @@
 |[CompareSimple]   | Yes | No  | No  | Compare two APL objects, either in WS or on disk (if SALT or acre managed)       |
 |[Compare]         | Yes | No  | No  | Adds powerful tools like "Merge" to `CompareSimple`                              |
 |[DateAndTime]     | Yes | Yes | Yes | Cast date and time, do maths with date, calculate Easter, week number and more   |
-|[DotNetZip]       | Yes | Yes | Yes | Zip and unzip files/folders                                                      |
+|[DotNetZip]       | Yes | Yes | Yes | Zip and unzip files/folders with .NET on all platforms                           |
 |[EventCodes]      | Yes | Yes | Yes | Provides symbolic names for all trappable events                                 |
 |[Execute]         | Yes | n/a | n/a | Start a new process or application                                               |
 |[FilesAndDirs]    | Yes | Yes | Yes | Deal with files and directories                                                  |
