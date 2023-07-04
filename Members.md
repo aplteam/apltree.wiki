@@ -16,6 +16,7 @@
 |[FilesAndDirs]    | Yes | Yes | Yes | Deal with files and directories                                                  |
 |[GitHubAPIv3]     | Yes | Yes | Yes | Interface to GitHub's REST API (v3)                                              |
 |[HandleError]     | Yes | Yes | Yes | Error trapping on a general level                                                |
+|[HashPasswords    | Yes | Yes | Yes | Salt and create a SHA256 hash for a password                                     |
 |[IniFiles]        | Yes | Yes | Yes | Dealing with INI files                                                           |
 |[Logger]          | Yes | Yes | Yes | Writing Log Files                                                                |
 |[MarkAPL]         | Yes | Yes | Yes | Converts Markdown to HTML5                                                       |
