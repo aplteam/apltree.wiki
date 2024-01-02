@@ -2,7 +2,7 @@
 |:-----------------|:----|:----|:----|:---------------------------------------------------------------------------------|
 |[APLProcess]      | Yes | Yes | Yes | Start an APL process from within APL in a controlled manner                      |
 |[APLTreeUtils2]   | Yes | Yes | Yes | General utilities; required by most of the following scripts                     |
-|[CodeBrowser]     | Yes | Yes | Yes | Compile single stand-alone HTML page with all the code specified                 |
+|[CodeBrowser](https://github.com/aplteam/CodeBrowser)     | Yes | Yes | Yes | Compile single stand-alone HTML page with all the code specified                 |
 |[CodeCoverage]    | Yes | Yes | Yes | Collect data that allow reporting on code coverage, typically for test cases     |
 |[CommTools]       | Yes | Yes | Yes | Basic communication tools for user commands etc                                  |
 |[CompareSimple]   | Yes | No  | No  | Compare two APL objects, either in WS or on disk (if SALT or acre managed)       |
